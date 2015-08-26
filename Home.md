@@ -2,6 +2,8 @@
 
 라는 부러움에서 시작한 프로젝트.
 
+***
+
 * Project: honeymon-blog
   - Sub project: [frontend](https://github.com/ihoneymon/honeymon-blog/wiki/Front-End)
     화면(View, Javascript, Css 등) 담당
