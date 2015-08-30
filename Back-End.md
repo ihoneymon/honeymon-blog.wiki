@@ -1,3 +1,4 @@
 SpringBoot 기반
   - Profiles 를 활용
-  - Spring Data JPA 사용
+  - 나름 도메인 지향 설계를 해본다. ORM을 쓰는거지.
+  - 스프링부트의 기능을 적극적으로 활용해보는...
